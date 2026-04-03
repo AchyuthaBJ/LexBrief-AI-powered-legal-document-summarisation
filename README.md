@@ -30,6 +30,7 @@ The browser will open automatically at `http://localhost:8501`.
 
 ```
 legal_summarizer/
+├── test/            # Contains some testing files
 ├── app.py           # Main Streamlit application
 ├── requirements.txt # Python dependencies
 └── README.md        # This file
