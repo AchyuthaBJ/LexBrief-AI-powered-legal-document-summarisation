@@ -42,7 +42,7 @@ legal_summarizer/
 
 ```
 ┌──────────────┐     ┌────────────────┐     ┌────────────────────┐
-│  Upload file │────▶│  Extract text  │────▶│  Clean & normalise │
+│  Upload file │────▶│  Extract text  │────▶│  Clean & normalise│
 │  (PDF / TXT) │     │  PyPDF2 / utf8 │     │  (whitespace etc.) │
 └──────────────┘     └────────────────┘     └────────┬───────────┘
                                                      │
